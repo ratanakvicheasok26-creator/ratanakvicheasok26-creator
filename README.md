@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=220&section=header&text=Welcome%20to%20My%20GitHub%20Profile&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Every%20Commit%20Tells%20a%20Story&descAlignY=55&descSize=18" width="100%"/>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/ratanakvicheasok26-creator">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2A9D8F&center=true&vCenter=true&width=600&lines=Student+%40+Kirirom+Institute+of+Technology;Building+with+Python%2C+Java+%26+AI;Turning+Ideas+Into+Working+Code" alt="Typing SVG" />
 </a>
 
@@ -44,10 +44,10 @@ I'm Sok Ratanak Vichea, Studying **Information Technology / Software Engineering
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=2A9D8F&icon_color=E9C46A"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical&hide_border=true&background=0D1117&ring=2A9D8F&fire=E9C46A"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ratanakvicheasok26-creator&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=2A9D8F&icon_color=E9C46A"/>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ratanakvicheasok26-creator&theme=radical&hide_border=true&background=0D1117&ring=2A9D8F&fire=E9C46A"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=2A9D8F"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ratanakvicheasok26-creator&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=2A9D8F"/>
 
 </div>
 
@@ -57,7 +57,7 @@ I'm Sok Ratanak Vichea, Studying **Information Technology / Software Engineering
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/ratanakvicheasok26-creator/ratanakvicheasok26-creator/output/github-contribution-grid-snake.svg" width="100%"/>
 
 </div>
 
@@ -67,8 +67,8 @@ I'm Sok Ratanak Vichea, Studying **Information Technology / Software Engineering
 
 <div align="center">
 
-<a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://t.me/YOUR_TELEGRAM"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+<a href="mailto:ratanakvichea.sok26@kit.edu.kh"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://t.me/Ratanak_Chinoshiki"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
 
 </div>
 
