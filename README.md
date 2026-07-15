@@ -2,8 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=220&section=header&text=Welcome%20to%20My%20GitHub%20Profile&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Every%20Commit%20Tells%20a%20Story&descAlignY=55&descSize=18" width="100%"/>
 
-<a href="https://github.com/ratanakvicheasok26-creator">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2A9D8F&center=true&vCenter=true&width=600&lines=Student+%40+Kirirom+Institute+of+Technology;Building+with+Python%2C+Java+%26+AI;Turning+Ideas+Into+Working+Code" alt="Typing SVG" />
+<a href="https://github.com/YOUR_USERNAME">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2A9D8F&center=true&vCenter=true&width=600&lines=Hello%2C+My+Name+is+Sok+Ratanak+Vichea;Student+%40+Kirirom+Institute+of+Technology;Passionate+about+Software+Engineering;Exploring+AI+%26+Machine+Learning;Building+with+Java%2C+Python+%26+React;Creative+Graphic+Designer+too;Always+Learning%2C+Always+Building;Turning+Ideas+Into+Working+Code" alt="Typing SVG" />
 </a>
 
 </div>
