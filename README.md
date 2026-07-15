@@ -12,7 +12,7 @@
 
 ## 🐦 About Me
 
-Studying **Information Technology / Software Engineering** at **Kirirom Institute of Technology (KiTH)**, Cambodia — with coursework spanning programming, graphic design, and AI concepts, and a love for exploring and learning beyond the classroom.
+I'm Sok Ratanak Vichea, Studying **Information Technology / Software Engineering** at **Kirirom Institute of Technology (KiTH)**, Cambodia — with coursework spanning programming, graphic design, and AI concepts, and a love for exploring and learning beyond the classroom.
 
 - 🔭 Currently building projects across Java, Python, and full-stack web development
 - 🎨 Blend technical work with graphic design — promotional materials, brochures, and UI
