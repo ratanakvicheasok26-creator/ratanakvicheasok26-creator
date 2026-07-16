@@ -43,9 +43,7 @@ I'm Sok Ratanak Vichea, Studying **Information Technology / Software Engineering
 📊 GitHub Activity & Insights
 
 <div align="center">
-Show Image
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ratanakvicheasok26-creator&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=2A9D8F&icon_color=E9C46A"/>
 <img height="165" src="https://streak-stats.demolab.com/?user=ratanakvicheasok26-creator&theme=radical&hide_border=true&background=0D1117&ring=2A9D8F&fire=E9C46A"/>
 </div>
 <br>
