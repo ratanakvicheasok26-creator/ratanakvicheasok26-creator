@@ -40,26 +40,21 @@ I'm Sok Ratanak Vichea, Studying **Information Technology / Software Engineering
 
 <br>
 
-## 📊 GitHub Stats
+📊 GitHub Activity & Insights
 
 <div align="center">
+Show Image
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=ratanakvicheasok26-creator&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=2A9D8F&icon_color=E9C46A"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ratanakvicheasok26-creator&theme=radical&hide_border=true&background=0D1117&ring=2A9D8F&fire=E9C46A"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ratanakvicheasok26-creator&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=2A9D8F"/>
-
+<img height="165" src="https://streak-stats.demolab.com/?user=ratanakvicheasok26-creator&theme=radical&hide_border=true&background=0D1117&ring=2A9D8F&fire=E9C46A"/>
 </div>
-
 <br>
-
-## 🐍 Contribution Snake
+🔥 Contribution Graph
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/ratanakvicheasok26-creator/ratanakvicheasok26-creator/output/github-contribution-grid-snake.svg" width="100%"/>
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ratanakvicheasok26-creator&theme=react-dark&hide_border=true&bg_color=0D1117&color=2A9D8F&line=E9C46A&point=ffffff" width="100%"/>
 </div>
+
 
 <br>
 
