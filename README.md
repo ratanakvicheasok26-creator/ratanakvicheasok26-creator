@@ -58,19 +58,26 @@ I'm **Sok Ratanak Vichea**, studying **Information Technology / Software Enginee
 
 <div align="center">
 
-<img height="165" src="https://streak-stats.demolab.com/?user=ratanakvicheasok26-creator&theme=radical&hide_border=true&background=0D1117&ring=2A9D8F&fire=E9C46A&currStreakLabel=2A9D8F&sideLabels=E9C46A"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ratanakvicheasok26-creator&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2A9D8F&icon_color=E9C46A&text_color=C9D1D9"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ratanakvicheasok26-creator&layout=compact&hide_border=true&bg_color=0D1117&title_color=2A9D8F&text_color=C9D1D9"/>
+<img height="165" src="https://streak-stats.demolab.com/?user=ratanakvicheasok26-creator&theme=radical&hide_border=true&background=0D1117&ring=2A9D8F&fire=E9C46A" alt="GitHub streak"/>
+
+<br><br>
+
+<a href="https://github.com/ratanakvicheasok26-creator?tab=followers"><img src="https://img.shields.io/github/followers/ratanakvicheasok26-creator?style=for-the-badge&logo=github&color=2A9D8F&labelColor=0D1117" alt="Followers"/></a>
+<a href="https://github.com/ratanakvicheasok26-creator?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View%20All-E9C46A?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Repositories"/></a>
+<a href="https://github.com/ratanakvicheasok26-creator?tab=stars"><img src="https://img.shields.io/badge/Stars-View%20All-2A5298?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="Stars"/></a>
 
 </div>
 
 <br>
 
-## 🔥 Contribution Graph
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ratanakvicheasok26-creator&theme=react-dark&hide_border=true&bg_color=0D1117&color=2A9D8F&line=E9C46A&point=ffffff" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ratanakvicheasok26-creator/ratanakvicheasok26-creator/output/github-contribution-grid-snake-dark.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/ratanakvicheasok26-creator/ratanakvicheasok26-creator/output/github-contribution-grid-snake.svg"/>
+</picture>
 
 </div>
 
