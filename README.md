@@ -18,12 +18,30 @@
 
 ## 👋 About Me
 
-I'm **Sok Ratanak Vichea**, studying **Information Technology / Software Engineering** at **Kirirom Institute of Technology (KiTH)**, Cambodia. My coursework spans programming, graphic design, and AI concepts, and I love exploring beyond the classroom.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,50:2A9D8F,100:E9C46A&height=2&animation=fadeIn" width="100%"/>
 
-- 🔭 Currently building projects across **Java**, **Python**, and **full-stack web development**
-- 🎨 Blending technical work with **graphic design**: promotional materials, brochures, and UI
-- 🌱 Exploring **AI concepts**, from agent architectures to applied automation
-- 💬 Ask me about **Java, Python, Spring Boot,** or **Pillow-based design automation**
+<a href="https://github.com/ratanakvicheasok26-creator">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1200&color=E9C46A&vCenter=true&width=680&height=28&lines=%3E+Passion+starts+the+project.+Execution+gives+it+meaning.;%3E+Bridging+reliable+backend+systems+with+clean+UI+design.;%3E+Building+practical+software+for+real-world+problems." alt="Engineering Perspective" />
+</a>
+
+I'm **Sok Ratanak Vichea**, a **Software Engineering** student at **Kirirom Institute of Technology (KIT)** in Cambodia. I focus on turning real-world ideas into working software—combining structured backend engineering, full-stack web development, and intentional UI design.
+
+- **Full-Stack Development:** Building end-to-end web applications and APIs using **Java (Spring Boot)**, **Python**, **React**, and **PostgreSQL**
+- **Applied AI & Automation:** Exploring AI agent architectures, workflow automation, and **Pillow-based** programmatic design tools
+- **Engineering Meets Design:** Pairing clean system architecture with visual craft across UI layouts and digital assets
+- **Open To:** Software engineering internships, open-source collaboration, and product-focused startup teams
+
+<details>
+<summary><strong>⚡ My Engineering Perspective (Click to expand)</strong></summary>
+
+<br>
+
+> Great software should run reliably under the hood and feel effortless on the surface. Writing code is only half the job—building something maintainable, purposeful, and intuitive for real users is what turns a project into a product.
+
+- **Approach:** Start from a real problem, ship a working version early, and iterate on both performance and user experience.
+- **Beyond the Classroom:** Constantly exploring modern web frameworks, AI workflows, and Linux-based developer tooling outside of coursework.
+
+</details>
 
 <br>
 
